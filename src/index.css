@@ -1,0 +1,45 @@
+@import '@fontsource-variable/fraunces';
+@import '@fontsource-variable/plus-jakarta-sans';
+
+:root {
+  --serif: 'Fraunces Variable', Georgia, serif;
+  --sans: 'Plus Jakarta Sans Variable', system-ui, sans-serif;
+  --paper: #fffdf8;
+  --accent: #a9844a;
+  --accent-deep: #7d5e2e;
+  --ink: #2b2118;
+  --ink-soft: #5c4d3e;
+  --muted: #8a7a68;
+  font-family: var(--sans);
+  color: var(--ink);
+  background: var(--paper);
+  -webkit-font-smoothing: antialiased;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  overflow-x: hidden;
+}
+
+.section {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 120px 24px;
+  line-height: 1.65;
+  color: var(--ink-soft);
+}
+.section h2 {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: clamp(1.9rem, 3.4vw, 3rem);
+  color: var(--ink);
+  margin: 0 0 1rem;
+}
